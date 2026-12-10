@@ -64,7 +64,8 @@ def calculate_summary(df):
     summary = (
         df.groupby(["group", "time"])
         .agg(
-            mean=("growth", "median"),
+            #mean=("growth", "median"),
+            mean=("length", "mean"),
             sd=("length", "std"),
             n=("length", "count")
         )
@@ -167,3 +168,6 @@ def main():
 
     print(f"\nFigure saved to: {OUTPUT_PNG}")
 
+    
+if __name__ == "__main__":             
+    main() #error 1 corrected: main() was defined but never called. Added entry point to run it

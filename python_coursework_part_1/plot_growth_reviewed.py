@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 
 """
-Description of code function:
+This is part of Q11 from LIFE4138 Python coursework.
+It is a review of plot_growth.py 
+
 This script tries to analyse and visualise the growth of plants measured
 over time in two experimental groups, a control group and a pesticide group. 
 
@@ -11,9 +13,9 @@ Then the program tries to plot each plants growth as well as mean.
 Output is expected to printed as well as growth_plot.png
 
 Suggested Improvements: Two errors identified:
-Error 1: the column "growth" does not exist in the data, as a correction, it was changed to "length". 
+Error 2: the column "growth" does not exist in the data, as a correction, it was changed to "length". 
 Also, "median" was being calculated but the label stated "mean". It was corrected to calculate mean
-Error 2:  main() was defined but never called, so the script ran without doing anything.
+Error 1:  main() was defined but never called, so the script ran without doing anything.
 To correct it, added entry point to run it
 
 Furthermore,
@@ -208,4 +210,4 @@ def main():
     print(f"\nFigure saved to: {OUTPUT_PNG}") #drawing and saving a plot, printing the information about where it was saved
 
 if __name__ == "__main__":             
-    main() #error 2 corrected: main() was defined but never called. Added entry point to run it
+    main() #error 1 corrected: main() was defined but never called. Added entry point to run it

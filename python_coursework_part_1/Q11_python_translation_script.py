@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 
 """
-Python translation of Q11_R_script_reviewed.R
+Python translation of R script from question 11.
 
 This script looks at how the body mass (mg) of insects changes under three
 treatments (Low, Moderate, High). It reads insect body mass data (days 0, 7,
